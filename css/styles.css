@@ -1,0 +1,163 @@
+@import url('https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,100..900;1,100..900&family=Zalando+Sans+Expanded:ital,wght@0,200..900;1,200..900&display=swap');
+
+/* Fuente global */
+body {
+    margin: 0;
+    font-family: 'Embed Code', sans-serif;
+}
+
+/* Header */
+.header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(231, 242, 239, 0.7); /* #E7F2EF con transparencia */
+    backdrop-filter: blur(6px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    z-index: 1000;
+}
+
+.header .logo {
+    font-size: 22px;
+    font-family: "Zalando Sans Expanded", sans-serif;
+    font-weight: 600;
+}
+
+.nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #243535;
+    font-weight: 200;
+    font-family: "Zalando Sans Expanded", sans-serif;
+}
+
+.nav a:hover {
+    text-decoration: underline;
+}
+
+/* Carrusel */
+.carousel {
+    margin-top: 80px;
+}
+
+.slide-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 80vh;
+}
+
+/* Colores de fondo personalizados */
+.slide-1 {
+  background: linear-gradient(
+    -195deg,          /* ángulo de la diagonal */
+    #A1C2BD 0%,
+    #A1C2BD 45%,     /* parte de arriba más chica */
+    #708993 45%, 
+    #708993 100%     /* parte de abajo */
+  );
+
+
+}
+
+.slide-2 {
+    background: linear-gradient(135deg, #A1C2BD, #E7F2EF);
+}
+
+.slide-3 {
+     background: linear-gradient(
+    195deg,          /* ángulo de la diagonal */
+    #A1C2BD 0%,
+    #A1C2BD 45%,     /* parte de arriba más chica */
+    #708993 45%, 
+    #708993 100%     /* parte de abajo */
+  );
+}
+
+/* Textos y contenidos */
+.slide-left, .slide-right {
+    font-family: "Zalando Sans Expanded", sans-serif;
+    width: 50%;
+    align-items: center;
+    padding:10%;
+}
+.tagline {
+  font-size: 24px; /* Ajusta el tamaño a tu gusto */
+  font-weight: bold; /* Opcional */
+  text-align: center; /* Centra el texto */
+}
+.slide-right {
+    display: flex;
+    flex-direction: column;
+ 
+}
+.parte-azul {
+  color: #217575; /* Azul */
+}
+
+.parte-negra {
+  color: #39494f; /* Negro */
+}
+
+.slide-img {
+    width: 40vh;
+    display: block;
+    padding: auto;
+}
+.fade-text1 {
+    font-family: "Zalando Sans Expanded", sans-serif;
+     font-weight: 600;
+}
+.fade-text2 {
+    font-family: "Zalando Sans Expanded", sans-serif;
+     font-weight: 400;
+}
+
+/* Botón Contactanos */
+.btn-contacto {
+    padding: 12px 20px;
+    border: none;
+    background: #243535;
+    color: white;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.btn-contacto:hover {
+    opacity: 0.8;
+}
+
+/* Animaciones suaves */
+.fade-text1 , .fade-text2 {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 1s forwards;
+}
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .slide-content {
+        flex-direction: column;
+        text-align: center;
+        justify-content: space-evenly;
+        padding: 10% 0%;
+    }
+    .slide-left, .slide-right {
+        width: 100%;
+    }
+    .slide-img {
+        width: 35%;
+        margin: auto;
+    }
+}
