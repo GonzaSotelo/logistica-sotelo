@@ -16,16 +16,24 @@
 </head>
 <body>
 
-    <!-- Header -->
-    <header class="header">
-        <div class="logo">Sotelo Envios</div>
-        <nav class="nav">
-            <a href="#">Inicio</a>
-            <a href="#sobre-nosotros">Sobre Nosotros</a>
-            <a href="#servicios">Servicios</a>
-            <a href="#contacto">Contactanos</a>
-        </nav>
-    </header>
+ <!-- Header -->
+<header class="header">
+  <div class="logo">Sotelo Envios</div>
+
+  <!-- Botón hamburguesa -->
+  <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">
+    ☰
+  </button>
+
+  <!-- Menú de navegación -->
+  <nav class="nav" id="nav-menu">
+    <a href="#">Inicio</a>
+    <a href="#sobre-nosotros">Sobre Nosotros</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#contacto">Contactanos</a>
+  </nav>
+</header>
+
 
     <!-- Carrusel -->
     <section id="inicio" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
@@ -76,6 +84,93 @@
 
         </div>
     </section>
+
+    <!-- Sobre Nosotros -->
+<section id="sobre-nosotros" class="sobre-nosotros">
+  <div class="container">
+    <div class="row align-items-center">
+      
+      <!-- Imagen -->
+      <div class="col-md-6">
+        <img src="img/imagen-sobrenosotros.png" alt="Equipo Sotelo Envíos" class="img-fluid rounded shadow">
+      </div>
+      
+      <!-- Texto -->
+      <div class="col-md-6">
+        <h2>Sobre Nosotros</h2>
+        <p>
+          En <strong>Sotelo Envíos</strong> somos una empresa familiar dedicada a brindar 
+          soluciones logísticas rápidas y seguras.  
+          Con una amplia experiencia en el rubro, nuestro compromiso es que cada paquete llegue 
+          en tiempo y forma, porque entendemos lo importante que es para vos y tus clientes.  
+        </p>
+        <p>
+          Nuestro objetivo es crecer junto a vos, ofreciendo un servicio transparente, confiable 
+          y siempre enfocado en la satisfacción de quienes confían en nosotros.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Servicios -->
+<section id="servicios" class="servicios">
+  <div class="container text-center">
+    <h2>Nuestros Servicios</h2>
+    <p class="intro">
+      Te ofrecemos una logística rápida, segura y eficiente. Así es como trabajamos:
+    </p>
+
+    <div class="row g-4 mt-4">
+      <!-- Card 1 -->
+      <div class="col-md-3 col-sm-6">
+        <div class="card servicio-card">
+          <div class="card-body">
+            <img src="img/retiro.png" alt="Recolección" class="icono-servicio">
+            <h5>Recolección</h5>
+            <p>Pasamos a retirar tus paquetes en el mismo día.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-md-3 col-sm-6">
+        <div class="card servicio-card">
+          <div class="card-body">
+            <img src="img/galpon.png" alt="Clasificación" class="icono-servicio">
+            <h5>Clasificación</h5>
+            <p>Organizamos los envíos en nuestro centro logístico.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-md-3 col-sm-6">
+        <div class="card servicio-card">
+          <div class="card-body">
+            <img src="img/camion.png" alt="Distribución" class="icono-servicio">
+            <h5>Distribución</h5>
+            <p>Cada chofer recibe su ruta optimizada.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="col-md-3 col-sm-6">
+        <div class="card servicio-card">
+          <div class="card-body">
+            <img src="img/entrega.png" alt="Entrega en el día" class="icono-servicio">
+            <h5>Entrega en el Día</h5>
+            <p>Garantizamos que tus envíos lleguen en menos de 24hs.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
 
     <!-- Placeholder para sección contacto -->
     <section id="contacto" style="height:300px; background:#E7F2EF; display:flex; align-items:center; justify-content:center;">

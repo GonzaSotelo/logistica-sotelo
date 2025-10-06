@@ -20,3 +20,21 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 });
+
+
+// Menú hamburguesa
+document.addEventListener("DOMContentLoaded", () => {
+  const toggleBtn = document.getElementById("menu-toggle");
+  const navMenu = document.getElementById("nav-menu");
+
+  toggleBtn.addEventListener("click", () => {
+    navMenu.classList.toggle("show");
+  });
+
+  // Cerrar el menú al hacer clic en un enlace
+  document.querySelectorAll(".nav a").forEach(link => {
+    link.addEventListener("click", () => {
+      navMenu.classList.remove("show");
+    });
+  });
+});
