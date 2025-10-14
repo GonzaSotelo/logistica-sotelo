@@ -21,9 +21,21 @@ body {
 }
 
 .header .logo {
-    font-size: 22px;
+  
     font-family: "Zalando Sans Expanded", sans-serif;
     font-weight: 600;
+    display: flex;
+    width: 24vw;
+
+}
+.logo img {
+  width: 6vh;
+  margin: 0px 4% -6px 0%;
+}
+
+.logo h1 {
+  font-size: 3vh;
+  align-content: end;
 }
 
 .nav a {
@@ -208,6 +220,65 @@ body {
   margin-bottom: 15px;
 }
 
+/* Sección Contacto */
+.contacto-section {
+  padding: 80px 20px;
+  background: linear-gradient(to bottom, #A1C2BD, #708993);
+  display: flex;
+  justify-content: center;
+}
+
+.contact-box {
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 12px;
+  padding: 40px;
+  max-width: 700px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  backdrop-filter: blur(5px);
+}
+
+.contact-box h2 {
+  font-family: "Zalando Sans Expanded", sans-serif;
+  color: #243535;
+}
+
+.btn-contacto-transparente {
+  padding: 12px 20px;
+  border: 2px solid #243535;
+  background: transparent;
+  color: #243535;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-contacto-transparente:hover {
+  background: #243535;
+  color: white;
+}
+
+/* Modal de Gracias */
+.modal-gracias {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: none;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-gracias .modal-content {
+  background: rgba(255,255,255,0.9);
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
 
 
 /* Estilos del botón hamburguesa */
@@ -249,6 +320,9 @@ body {
     margin: 10px 0;
     font-size: 16px;
   }
+.logo h1 {
+  display: none;
+}
 }
 
 /* Responsive */

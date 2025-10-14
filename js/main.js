@@ -38,3 +38,39 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 });
+
+
+
+document.getElementById("contactForm").addEventListener("submit", function(event) {
+  const nombre = document.getElementById("nombre").value.trim();
+  const lugar = document.getElementById("lugar").value.trim();
+  const cantidad = document.getElementById("cantidad").value.trim();
+  const mensaje = document.getElementById("mensaje").value.trim();
+
+  if (!nombre || !lugar || !cantidad || !mensaje) {
+    alert("Por favor completá todos los campos obligatorios.");
+    event.preventDefault();
+  }
+});
+
+
+
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+  e.preventDefault(); // Evita que se envíe inmediatamente
+
+  const form = e.target;
+
+function mostrarModal(event) {
+    event.preventDefault(); // Evita que se envíe de inmediato
+
+    const modal = document.getElementById("modalGracias");
+    modal.style.display = "flex";
+
+    setTimeout(() => {
+      event.target.submit(); // Envía el formulario después de mostrar el modal
+    }, 2000);
+}
+
+function cerrarModal() {
+    document.getElementById("modalGracias").style.display = "none";
+}

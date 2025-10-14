@@ -18,7 +18,7 @@
 
  <!-- Header -->
 <header class="header">
-  <div class="logo">Sotelo Envios</div>
+  <div class="logo"><img src="img/logo2.png" alt="">  <h1>Sotelo Envios</h1>  </div>
 
   <!-- Botón hamburguesa -->
   <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">
@@ -127,6 +127,7 @@
       <div class="col-md-3 col-sm-6">
         <div class="card servicio-card">
           <div class="card-body">
+          
             <img src="img/retiro.png" alt="Recolección" class="icono-servicio">
             <h5>Recolección</h5>
             <p>Pasamos a retirar tus paquetes en el mismo día.</p>
@@ -172,10 +173,51 @@
 
 
 
-    <!-- Placeholder para sección contacto -->
-    <section id="contacto" style="height:300px; background:#E7F2EF; display:flex; align-items:center; justify-content:center;">
-        <h3>Sección Contactanos (próximamente)</h3>
-    </section>
+<!-- Sección Contactanos -->
+<section id="contacto" class="contacto-section">
+  <div class="container contact-box">
+    <h2 class="text-center mb-4">Contactanos</h2>
+    <form action="https://formsubmit.co/sotelogonzalodamian@gmail.com" method="POST" onsubmit="mostrarModal(event)">
+      
+      <div class="row">
+        <div class="col-md-6 mb-3">
+          <label>Nombre y Apellido</label>
+          <input type="text" name="nombre" class="form-control" required>
+        </div>
+        <div class="col-md-6 mb-3">
+          <label>Lugar de despacho</label>
+          <input type="text" name="lugar" class="form-control" required>
+        </div>
+      </div>
+
+      <div class="mb-3">
+        <label>Cantidad de pedidos por semana (aprox)</label>
+        <input type="number" name="pedidos" class="form-control" required>
+      </div>
+
+      <div class="mb-3">
+        <label>Mensaje</label>
+        <textarea name="mensaje" class="form-control" rows="4" required></textarea>
+      </div>
+
+      <!-- Evitar spam -->
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_next" value="">
+
+      <button type="submit" class="btn-contacto-transparente">Enviar consulta</button>
+
+    </form>
+  </div>
+</section>
+
+<!-- Modal de agradecimiento -->
+<div class="modal-gracias" id="modalGracias">
+  <div class="modal-content">
+    <p>✅ ¡Gracias por contactarnos!<br>Te responderemos a la brevedad.</p>
+    <button onclick="cerrarModal()" class="btn-contacto-transparente">Cerrar</button>
+  </div>
+</div>
+
 
     <!-- Bootstrap JS -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
