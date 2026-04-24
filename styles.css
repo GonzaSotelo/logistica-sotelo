@@ -1,0 +1,122 @@
+body {
+  font-family: 'Poppins', sans-serif;
+}
+/* contenedor de imagen del hero */
+.hero-img {
+  width: 100%;
+  height: 350px; /* mismo tamaño para todas */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* imagen */
+.hero-img img {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.service-card {
+  border-radius: 15px;
+  transition: 0.3s;
+  text-align: center;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.service-card i {
+  color: #1f5c57;
+}
+
+.destacado {
+  background: #1f5c57;
+  color: white;
+}
+
+.cobertura {
+  background: #f5f7f7;
+}
+
+.footer {
+  background: #0f3d3a;
+}
+
+.footer h6 {
+  margin-bottom: 15px;
+}
+
+.footer-link {
+  color: #ccc;
+  text-decoration: none;
+}
+
+.footer-link:hover {
+  color: white;
+}
+
+.social i {
+  font-size: 20px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.hero {
+  background: linear-gradient(135deg, #0f3d3a 30%, #1f5c57 70%);
+  position: relative;
+  overflow: hidden;
+  color: white;
+  padding: 120px 0;
+}
+
+/* detalle tipo forma */
+.hero::before {
+  content: "";
+  position: absolute;
+  right: -100px;
+  top: 0;
+  width: 400px;
+  height: 100%;
+  background: rgba(255,255,255,0.05);
+  transform: skewX(-20deg);
+}
+
+
+.hero h1 {
+  font-size: 2.5rem;
+}
+
+.service-card {
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+}
+
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25d366;
+  color: white;
+  padding: 15px;
+  border-radius: 50%;
+  font-size: 22px;
+}
+
+/* ANIMACIONES */
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.6s ease;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}

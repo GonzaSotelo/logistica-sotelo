@@ -1,229 +1,282 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Sotelo Envios</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- Google Font: Embed Code -->
-    <link href="https://fonts.googleapis.com/css2?family=Embed+Code&display=swap" rel="stylesheet">
+  <title>Sotelo Envíos</title>
 
-    <!-- Bootstrap CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
 
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="css/styles.css">
+  <!-- CSS -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
+
 <body>
 
- <!-- Header -->
-<header class="header">
-  <div class="logo"><img src="img/logo2.png" alt="">  <h1>Sotelo Envios</h1>  </div>
-
-  <!-- Botón hamburguesa -->
-  <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">
-    ☰
-  </button>
-
-  <!-- Menú de navegación -->
-  <nav class="nav" id="nav-menu">
-    <a href="#">Inicio</a>
-    <a href="#sobre-nosotros">Sobre Nosotros</a>
-    <a href="#servicios">Servicios</a>
-    <a href="#contacto">Contactanos</a>
-  </nav>
-</header>
-
-
-    <!-- Carrusel -->
-    <section id="inicio" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
-        <div class="carousel-inner">
-
-            <!-- Slide 1 - Geométrico -->
-            <div class="carousel-item active slide-1">
-                <div class="slide-content">
-                    <div class="slide-left">
-                        <h2 class="fade-text1">Hacer los envíos nunca fue tan fácil</h2>
-                        <p class="fade-text2">Nos encargamos de que tus envíos lleguen antes de las 24hs la compra. Gracias a nuestra red de transporte eficiente y nuestro equipo comprometido, aseguramos entregas rápidas y seguras, para que tus productos lleguen a destino en tiempo récord. Nos ocupamos de todo, desde la recolección hasta la entrega, para que vos solo tengas que preocuparte por tus clientes
-                    </div>
-                    <div class="slide-right">
-                        <p class="tagline">
-  <span class="parte-azul">Vos vendés,</span><br>
-  <span class="parte-negra">nosotros lo llevamos</span>
-</p>
-                        <img src="img/imagen-vendedor.png" alt="Logística" class="slide-img fade-text">
-                    </div>
-                </div>
-            </div>
-
-            <!-- Slide 2 - Degradado -->
-            <div class="carousel-item slide-2">
-                <div class="slide-content">
-                    <div class="slide-left">
-                        <h2 class="fade-text1">Envios rápidos y seguros</h2>
-                        <p class="fade-text2">Tu cliente compra, y nosotros nos encargamos de todo lo demás. Desde la recolección hasta la entrega, garantizamos que cada envío llegue a tiempo y en perfectas condiciones. Olvidate de preocuparte por la logística, nosotros hacemos que tus productos lleguen rápido y seguro a su destino.</p>
-                    </div>
-                    <div class="slide-right">
-                        <button class="btn-contacto fade-text" onclick="scrollToContact()">Solicitar Envío</button>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Slide 3 - Geométrico -->
-            <div class="carousel-item slide-3">
-                <div class="slide-content">
-                    <div class="slide-left">
-                        <h2 class="fade-text1">Cobertura en múltiples zonas</h2>
-                        <p class="fade-text2">Estamos en constante expansión, ampliando nuestras rutas para llegar cada día más lejos. Nuestro objetivo es que ningún destino quede fuera de nuestro alcance, llevando tus envíos de manera rápida y segura a más ciudades y barrios. Gracias a nuestra red logística en crecimiento y a nuestro equipo comprometido, cada día podemos ofrecer un servicio más amplio y eficiente, conectando personas y negocios sin importar la distancia</p>
-                    </div>
-                    <div class="slide-right">
-                        <img src="img/imagen-envios.png" alt="Logística 2" class="slide-img fade-text">
-                    </div>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- Sobre Nosotros -->
-<section id="sobre-nosotros" class="sobre-nosotros">
+<!-- HEADER -->
+<nav class="navbar navbar-expand-lg bg-white shadow-sm fixed-top">
   <div class="container">
-    <div class="row align-items-center">
-      
-      <!-- Imagen -->
-      <div class="col-md-6">
-        <img src="img/imagen-sobrenosotros.png" alt="Equipo Sotelo Envíos" class="img-fluid rounded shadow">
-      </div>
-      
-      <!-- Texto -->
-      <div class="col-md-6">
-        <h2>Sobre Nosotros</h2>
-        <p>
-          En <strong>Sotelo Envíos</strong> somos una empresa familiar dedicada a brindar 
-          soluciones logísticas rápidas y seguras.  
-          Con una amplia experiencia en el rubro, nuestro compromiso es que cada paquete llegue 
-          en tiempo y forma, porque entendemos lo importante que es para vos y tus clientes.  
-        </p>
-        <p>
-          Nuestro objetivo es crecer junto a vos, ofreciendo un servicio transparente, confiable 
-          y siempre enfocado en la satisfacción de quienes confían en nosotros.
-        </p>
-      </div>
 
+    <a class="navbar-brand fw-bold" href="#">SOTELO ENVÍOS</a>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Servicios</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Cobertura</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Contacto</a></li>
+      </ul>
     </div>
   </div>
-</section>
+</nav>
 
-<!-- Servicios -->
-<section id="servicios" class="servicios">
-  <div class="container text-center">
-    <h2>Nuestros Servicios</h2>
-    <p class="intro">
-      Te ofrecemos una logística rápida, segura y eficiente. Así es como trabajamos:
-    </p>
+<!-- HERO CON CARRUSEL -->
+<section class="hero">
+  <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2500" >
 
-    <div class="row g-4 mt-4">
-      <!-- Card 1 -->
-      <div class="col-md-3 col-sm-6">
-        <div class="card servicio-card">
-          <div class="card-body">
-          
-            <img src="img/retiro.png" alt="Recolección" class="icono-servicio">
-            <h5>Recolección</h5>
-            <p>Pasamos a retirar tus paquetes en el mismo día.</p>
-          </div>
-        </div>
-      </div>
+    <div class="carousel-inner">
 
-      <!-- Card 2 -->
-      <div class="col-md-3 col-sm-6">
-        <div class="card servicio-card">
-          <div class="card-body">
-            <img src="img/galpon.png" alt="Clasificación" class="icono-servicio">
-            <h5>Clasificación</h5>
-            <p>Organizamos los envíos en nuestro centro logístico.</p>
-          </div>
-        </div>
-      </div>
+      <!-- SLIDE 1 -->
+      <div class="carousel-item active">
+        <div class="container">
+          <div class="row align-items-center">
 
-      <!-- Card 3 -->
-      <div class="col-md-3 col-sm-6">
-        <div class="card servicio-card">
-          <div class="card-body">
-            <img src="img/camion.png" alt="Distribución" class="icono-servicio">
-            <h5>Distribución</h5>
-            <p>Cada chofer recibe su ruta optimizada.</p>
-          </div>
-        </div>
-      </div>
+            <div class="col-lg-6 text-center text-lg-start ">
+              <h1>En La Matanza,<br> llegamos antes de las 21hs</h1>
+              <p>Entregas rápidas y eficientes para Mercado Flex.</p>
+              <a href="#" class="btn btn-success btn-lg">Quiero cumplir con Mercado Flex</a>
+            </div>
 
-      <!-- Card 4 -->
-      <div class="col-md-3 col-sm-6">
-        <div class="card servicio-card">
-          <div class="card-body">
-            <img src="img/entrega.png" alt="Entrega en el día" class="icono-servicio">
-            <h5>Entrega en el Día</h5>
-            <p>Garantizamos que tus envíos lleguen en menos de 24hs.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-
-
-<!-- Sección Contactanos -->
-<section id="contacto" class="contacto-section">
-  <div class="container contact-box">
-    <h2 class="text-center mb-4">Contactanos</h2>
-    <form action="https://formsubmit.co/sotelogonzalodamian@gmail.com" method="POST" onsubmit="mostrarModal(event)">
-      
-      <div class="row">
-        <div class="col-md-6 mb-3">
-          <label>Nombre y Apellido</label>
-          <input type="text" name="nombre" class="form-control" required>
-        </div>
-        <div class="col-md-6 mb-3">
-          <label>Lugar de despacho</label>
-          <input type="text" name="lugar" class="form-control" required>
-        </div>
-      </div>
-
-      <div class="mb-3">
-        <label>Cantidad de pedidos por semana (aprox)</label>
-        <input type="number" name="pedidos" class="form-control" required>
-      </div>
-
-      <div class="mb-3">
-        <label>Mensaje</label>
-        <textarea name="mensaje" class="form-control" rows="4" required></textarea>
-      </div>
-
-      <!-- Evitar spam -->
-      <input type="hidden" name="_captcha" value="false">
-      <input type="hidden" name="_next" value="">
-
-      <button type="submit" class="btn-contacto-transparente">Enviar consulta</button>
-
-    </form>
-  </div>
-</section>
-
-<!-- Modal de agradecimiento -->
-<div class="modal-gracias" id="modalGracias">
-  <div class="modal-content">
-    <p>✅ ¡Gracias por contactarnos!<br>Te responderemos a la brevedad.</p>
-    <button onclick="cerrarModal()" class="btn-contacto-transparente">Cerrar</button>
+     <div class="col-lg-6 text-center">
+  <div class="hero-img">
+    <img src="img/logo1.png" class="img-fluid">
   </div>
 </div>
 
+          </div>
+        </div>
+      </div>
 
-    <!-- Bootstrap JS -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+   <!-- SLIDE 2 -->
+<div class="carousel-item">
+  <div class="container">
+  <div class="row align-items-center">
 
-    <!-- Custom JS -->
-    <script src="js/main.js"></script>
+  <!-- IMAGEN -->
+<div class="col-lg-6 text-center">
+  <div class="hero-img">
+    <img src="img/logo2.png" class="img-fluid">
+  </div>
+</div>
+
+  <!-- TEXTO -->
+  <div class="col-lg-6 text-center text-lg-start text-white order-1 order-lg-2">
+    <h1>Vos vendés,<br> nosotros lo llevamos</h1>
+    <p>Nos encargamos de toda la logística.</p>
+    <a href="#" class="btn btn-success btn-lg">Quiero empezar</a>
+  </div>
+
+</div>
+  </div>
+</div>
+
+    </div>
+
+    <!-- CONTROLES -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+
+    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+
+  </div>
+</section>
+
+<section class="py-5 bg-light text-center">
+  <div class="container">
+    <h2 class="mb-5">Nuestros Servicios</h2>
+
+    <div class="row g-4">
+
+      <!-- CARD -->
+      <div class="col-md-6 col-lg-3">
+        <div class="card service-card h-100">
+          <div class="card-body">
+            <i class="fas fa-truck fa-2x mb-3"></i>
+            <h5>Recolección</h5>
+            <p>Retiramos tus paquetes el mismo día.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD -->
+      <div class="col-md-6 col-lg-3">
+        <div class="card service-card h-100">
+          <div class="card-body">
+            <i class="fas fa-warehouse fa-2x mb-3"></i>
+            <h5>Clasificación</h5>
+            <p>Organizamos tus envíos en nuestro centro logístico.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD -->
+      <div class="col-md-6 col-lg-3">
+        <div class="card service-card h-100">
+          <div class="card-body">
+            <i class="fas fa-shipping-fast fa-2x mb-3"></i>
+            <h5>Distribución</h5>
+            <p>Rutas optimizadas para entregas eficientes.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD -->
+      <div class="col-md-6 col-lg-3">
+        <div class="card service-card h-100">
+          <div class="card-body">
+            <i class="fas fa-check-circle fa-2x mb-3"></i>
+            <h5>Entrega en el día</h5>
+            <p>Garantizamos entregas antes de las 21hs.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- COBERTURA -->
+<section class="py-5 cobertura">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <!-- IMAGEN -->
+      <div class="col-lg-6 fade-in">
+        <img src="img/imagen-envios.png" class="img-fluid">
+      </div>
+
+      <!-- TEXTO -->
+      <div class="col-lg-6 fade-in">
+        <h2>Estamos en La Matanza</h2>
+        <p>Trabajamos en toda la zona para entregas rápidas.</p>
+
+        <div class="row">
+
+          <div class="col-6">
+            <h5>Matanza Norte</h5>
+            <ul>
+              <li>San Justo</li>
+              <li>Ramos Mejía</li>
+              <li>Lomas del Mirador</li>
+              <li>Villa Luzuriaga</li>
+            </ul>
+          </div>
+
+          <div class="col-6">
+            <h5>Matanza Sur</h5>
+            <ul>
+              <li>González Catán</li>
+              <li>Laferrere</li>
+              <li>Virrey del Pino</li>
+              <li>Isidro Casanova</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section class="py-5">
+  <div class="container">
+    <div class="row">
+
+      <div class="col-lg-6 fade-in">
+        <h2>Escribinos y resolvamos tu logística</h2>
+      </div>
+
+      <div class="col-lg-6 fade-in">
+        <form>
+          <input class="form-control mb-3" placeholder="Nombre">
+          <input class="form-control mb-3" placeholder="Lugar de despacho">
+          <textarea class="form-control mb-3" placeholder="Mensaje"></textarea>
+          <button class="btn btn-success w-100">Enviar</button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer text-white pt-5 pb-3">
+  <div class="container">
+    <div class="row text-start">
+
+      <!-- LOGO + TEXTO -->
+      <div class="col-lg-4 mb-4">
+        <h5 class="fw-bold">SOTELO ENVÍOS</h5>
+        <p>
+          Entregas Flex en el día en La Matanza.  
+          Rapidez, eficiencia y compromiso.
+        </p>
+      </div>
+
+      <!-- NAVEGACIÓN -->
+      <div class="col-lg-4 mb-4">
+        <h6>Navegación</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="footer-link">Inicio</a></li>
+          <li><a href="#" class="footer-link">Servicios</a></li>
+          <li><a href="#" class="footer-link">Cobertura</a></li>
+          <li><a href="#" class="footer-link">Contacto</a></li>
+        </ul>
+      </div>
+
+      <!-- CONTACTO -->
+      <div class="col-lg-4 mb-4">
+        <h6>Contacto</h6>
+        <p>📞 11 1234 5678</p>
+        <p>✉️ hola@soteloenvios.com</p>
+
+        <div class="social">
+          <i class="fab fa-whatsapp"></i>
+          <i class="fab fa-instagram"></i>
+          <i class="fab fa-facebook"></i>
+        </div>
+      </div>
+
+    </div>
+
+    <hr>
+
+    <div class="text-center">
+      <small>© 2024 Sotelo Envíos. Todos los derechos reservados.</small>
+    </div>
+  </div>
+</footer>
+<!-- WHATSAPP -->
+<a href="#" class="whatsapp">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
 
 </body>
 </html>
