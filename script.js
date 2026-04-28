@@ -18,3 +18,4 @@ carousel.addEventListener('mouseenter', () => {
 carousel.addEventListener('mouseleave', () => {
   bootstrap.Carousel.getInstance(carousel).cycle();
 });
+

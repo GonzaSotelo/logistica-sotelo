@@ -31,9 +31,9 @@
     <div class="collapse navbar-collapse" id="menu">
       <ul class="navbar-nav ms-auto">
         <li class="nav-item"><a class="nav-link" href="#">Inicio</a></li>
-        <li class="nav-item"><a class="nav-link" href="#">Servicios</a></li>
-        <li class="nav-item"><a class="nav-link" href="#">Cobertura</a></li>
-        <li class="nav-item"><a class="nav-link" href="#">Contacto</a></li>
+        <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+        <li class="nav-item"><a class="nav-link" href="#cobertura">Cobertura</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
       </ul>
     </div>
   </div>
@@ -52,13 +52,15 @@
 
             <div class="col-lg-6 text-center text-lg-start ">
               <h1>En La Matanza,<br> llegamos antes de las 21hs</h1>
-              <p>Entregas rápidas y eficientes para Mercado Flex.</p>
-              <a href="#" class="btn btn-success btn-lg">Quiero cumplir con Mercado Flex</a>
+              <p>Con las nuevas reglas de Mercado Flex, es fundamental que todos tus envíos sean entregados antes de las 21 hs. Si no cumplís con los tiempos, los envíos pueden quedar demorados y eso impacta directamente en tu reputación como vendedor.
+
+Entregar a tiempo no solo evita problemas, sino que también mejora tu visibilidad y aumenta tus ventas. Las publicaciones con entregas correctas mantienen el beneficio de “Llega hoy”, logrando mayor exposición en las búsquedas.</p>
+              <a href="https://wa.me/541140974034?text=Hola%20quiero%20consultar%20por%20envios%20Flex" class="btn btn-success btn-lg">Quiero cumplir con Mercado Flex</a>
             </div>
 
      <div class="col-lg-6 text-center">
   <div class="hero-img">
-    <img src="img/logo1.png" class="img-fluid">
+    <img src="img/fotocamioneta.png" class="img-fluid">
   </div>
 </div>
 
@@ -81,8 +83,10 @@
   <!-- TEXTO -->
   <div class="col-lg-6 text-center text-lg-start text-white order-1 order-lg-2">
     <h1>Vos vendés,<br> nosotros lo llevamos</h1>
-    <p>Nos encargamos de toda la logística.</p>
-    <a href="#" class="btn btn-success btn-lg">Quiero empezar</a>
+    <p>Enfocate en hacer crecer tu negocio y olvidate de la logística. Nosotros nos encargamos de retirar y entregar tus pedidos de forma rápida y eficiente en La Matanza.
+
+Gracias a nuestra operación zonificada, optimizamos cada recorrido para cumplir con los tiempos de Mercado Flex, asegurando entregas antes de las 21 hs y manteniendo tu reputación como vendedor.</p>
+    <a href="https://wa.me/541140974034?text=Hola%20quiero%20consultar%20por%20envios%20Flex" class="btn btn-success btn-lg">Quiero empezar</a>
   </div>
 
 </div>
@@ -110,7 +114,7 @@
     <div class="row g-4">
 
       <!-- CARD -->
-      <div class="col-md-6 col-lg-3">
+      <div class="col-md-6 col-lg-3" id="servicios">
         <div class="card service-card h-100">
           <div class="card-body">
             <i class="fas fa-truck fa-2x mb-3"></i>
@@ -158,7 +162,7 @@
 </section>
 
 <!-- COBERTURA -->
-<section class="py-5 cobertura">
+<section class="py-5 cobertura" id="cobertura">
   <div class="container">
     <div class="row align-items-center">
 
@@ -180,7 +184,13 @@
               <li>San Justo</li>
               <li>Ramos Mejía</li>
               <li>Lomas del Mirador</li>
-              <li>Villa Luzuriaga</li>
+              <li>V. Luzuriaga</li>
+         <li>Tablada</li>
+              <li>Aldo Bonzi</li>
+              <li>V. Madero</li>
+              <li>V. Celina</li>
+              <li>Tapiales</li>
+               <li>C. Evita</li>
             </ul>
           </div>
 
@@ -191,6 +201,7 @@
               <li>Laferrere</li>
               <li>Virrey del Pino</li>
               <li>Isidro Casanova</li>
+              <li>R. Castillo</li>
             </ul>
           </div>
 
@@ -202,7 +213,7 @@
 </section>
 
 <!-- CONTACTO -->
-<section class="py-5">
+<section class="py-5" id="contacto">
   <div class="container">
     <div class="row">
 
@@ -211,11 +222,20 @@
       </div>
 
       <div class="col-lg-6 fade-in">
-        <form>
-          <input class="form-control mb-3" placeholder="Nombre">
-          <input class="form-control mb-3" placeholder="Lugar de despacho">
-          <textarea class="form-control mb-3" placeholder="Mensaje"></textarea>
-          <button class="btn btn-success w-100">Enviar</button>
+        <form action="https://formsubmit.co/logisticasotelohermanos@gmail.com" method="POST">
+
+          <input type="text" name="nombre" class="form-control mb-3" placeholder="Nombre" required>
+
+          <input type="text" name="lugar" class="form-control mb-3" placeholder="Lugar de despacho" required>
+
+          <textarea name="mensaje" class="form-control mb-3" placeholder="Mensaje"></textarea>
+
+          <button type="submit" class="btn btn-success w-100">Enviar</button>
+
+          <!-- CONFIGURACIONES -->
+          <input type="hidden" name="_subject" value="Nuevo contacto desde la web">
+          <input type="hidden" name="_captcha" value="false">
+
         </form>
       </div>
 
@@ -251,8 +271,8 @@
       <!-- CONTACTO -->
       <div class="col-lg-4 mb-4">
         <h6>Contacto</h6>
-        <p>📞 11 1234 5678</p>
-        <p>✉️ hola@soteloenvios.com</p>
+        <p>📞 11 4097 4034 </p>
+        <p>✉️ logisticasotelohermanos@gmail.com</p>
 
         <div class="social">
           <i class="fab fa-whatsapp"></i>
@@ -271,7 +291,9 @@
   </div>
 </footer>
 <!-- WHATSAPP -->
-<a href="#" class="whatsapp">
+<a href="https://wa.me/541140974034?text=Hola%20quiero%20consultar%20por%20envios%20Flex"
+   class="whatsapp"
+   target="_blank">
   <i class="fab fa-whatsapp"></i>
 </a>
 
